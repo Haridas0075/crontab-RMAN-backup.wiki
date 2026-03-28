@@ -12,3 +12,8 @@ Create RMAN backup files scripts
 Create a crontab job for every day 8 pm 
 
 <img width="240" height="32" alt="image" src="https://github.com/user-attachments/assets/9f07377e-5c13-4b49-9dea-688956fe46b8" />
+
+Chack status 
+
+<img width="586" height="44" alt="image" src="https://github.com/user-attachments/assets/fc0d8d98-52c1-4805-b721-3e3e2f7e9aaa" />
+
