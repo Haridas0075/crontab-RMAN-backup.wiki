@@ -17,3 +17,6 @@ Chack status
 
 <img width="586" height="44" alt="image" src="https://github.com/user-attachments/assets/fc0d8d98-52c1-4805-b721-3e3e2f7e9aaa" />
 
+<img width="613" height="133" alt="image" src="https://github.com/user-attachments/assets/568db9cf-5b7f-45cb-84f0-a72acc8bacfd" />
+
+
